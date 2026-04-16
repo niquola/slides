@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>AI и будущее IT индустрии</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/plugin/highlight/monokai.css">
+  <style>
+    :root {
+      --r-heading-font: 'Georgia', serif;
+      --r-main-font: 'Helvetica Neue', Arial, sans-serif;
+    }
+    .reveal { font-size: 32px; }
+    .reveal h1 { font-size: 2.2em; text-transform: none; }
+    .reveal h2 { font-size: 1.6em; text-transform: none; }
+    .reveal h3 { font-size: 1.2em; text-transform: none; color: #e7ad52; }
+    .reveal blockquote {
+      background: rgba(255,255,255,0.05);
+      border-left: 4px solid #e7ad52;
+      padding: 20px 30px;
+      font-style: italic;
+      width: 85%;
+    }
+    .reveal .highlight-orange { color: #e7ad52; }
+    .reveal .highlight-red { color: #ff6b6b; }
+    .reveal .highlight-green { color: #51cf66; }
+    .reveal .highlight-blue { color: #74c0fc; }
+    .reveal .dim { color: #888; }
+    .reveal .big-number {
+      font-size: 3em;
+      font-weight: bold;
+      color: #e7ad52;
+    }
+    .reveal .big-text {
+      font-size: 1.8em;
+      font-weight: bold;
+    }
+    .reveal ul { text-align: left; }
+    .reveal li { margin-bottom: 0.4em; }
+    .reveal .two-col {
+      display: flex;
+      gap: 40px;
+      text-align: left;
+    }
+    .reveal .two-col > div { flex: 1; }
+    .reveal .layer-badge {
+      display: inline-block;
+      background: #e7ad52;
+      color: #000;
+      padding: 4px 16px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 0.8em;
+      margin-bottom: 10px;
+    }
+    .reveal .timeline {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin: 40px 0;
+    }
+    .reveal .timeline-item {
+      text-align: center;
+      flex: 1;
+    }
+    .reveal .timeline-arrow {
+      font-size: 2em;
+      color: #e7ad52;
+    }
+    .reveal section { text-align: center; }
+    .reveal section ul, .reveal section ol { display: inline-block; text-align: left; }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ===== TITLE ===== -->
+      <section data-background-gradient="linear-gradient(135deg, #0d1117 0%, #161b22 50%, #1a1a2e 100%)">
+        <h1>AI и будущее<br>IT индустрии</h1>
+        <p class="dim" style="margin-top: 40px;">История, которая уже случилась —<br>и что она значит для нас</p>
+      </section>
+
+      <!-- ===== ВОПРОСЫ В ЗАЛ ===== -->
+      <section data-background-color="#0d1117">
+        <h2>Вопрос залу</h2>
+        <p class="fragment big-text" style="margin-top: 60px;">Кто работает в IT<br>или в смежных областях?</p>
+        <p class="fragment dim" style="margin-top: 30px;">🙋 Поднимите руки</p>
+      </section>
+
+      <section data-background-color="#0d1117">
+        <h2>Второй вопрос</h2>
+        <p class="fragment big-text" style="margin-top: 60px;">Кто уверен, что его фирма<br>будет существовать через 10 лет<br><span class="highlight-orange">в том же виде?</span></p>
+        <p class="fragment dim" style="margin-top: 30px;">🙋 Поднимите руки</p>
+      </section>
+
+      <!-- ===== МОЯ ПОЗИЦИЯ ===== -->
+      <section data-background-color="#1a0000">
+        <blockquote style="font-size: 1.1em;">
+          Большинство ваших фирм через 10 лет<br>
+          <span class="highlight-red" style="font-size: 1.3em;">не будет существовать</span><br>
+          в том же виде.
+        </blockquote>
+        <p class="fragment" style="margin-top: 40px;">И я расскажу почему —<br>через историю, которая <strong>уже случилась</strong>.</p>
+      </section>
+
+      <!-- ===== ИСТОРИЯ ЭЛЕКТРОНИКИ: КАК БЫЛО ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(180deg, #0d1117 0%, #1a1a2e 100%)">
+          <h2>История электроники</h2>
+          <p class="dim">Полвека назад</p>
+          <p style="font-size: 5em; margin: 20px 0;">📻</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Как было</h3>
+          <ul>
+            <li class="fragment">В каждом районе — <strong>мастерские</strong> по ремонту ТВ и радио</li>
+            <li class="fragment">Тысячи мелких производителей компонентов</li>
+            <li class="fragment">Целый класс инженеров-радиотехников</li>
+            <li class="fragment">Каждый 3-5 технический специалист —<br>связан с электроникой</li>
+          </ul>
+          <p class="fragment" style="margin-top: 30px; color: #51cf66;">Распределённая индустрия. Работа для всех.</p>
+        </section>
+
+        <section data-background-color="#1a0000">
+          <h3>Что произошло</h3>
+          <ul>
+            <li class="fragment"><strong>Микроэлектроника</strong> и массовое производство</li>
+            <li class="fragment">Чинить стало <span class="highlight-red">дороже</span>, чем покупать новое</li>
+            <li class="fragment">Производство → огромные заводы в Азии</li>
+            <li class="fragment">Барьер входа стал <span class="highlight-red">непреодолимым</span></li>
+          </ul>
+          <p class="fragment" style="margin-top: 30px;">Мастерские закрылись. Средние производители разорились.<br><strong>Целая экосистема испарилась за 10-20 лет.</strong></p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Кто остался</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <p style="font-size: 3em;">🏭</p>
+              <p><strong>Гиганты</strong><br><span class="dim">с миллиардными<br>инвестициями</span></p>
+            </div>
+            <div class="timeline-item dim" style="font-size: 0.8em;">
+              <p style="font-size: 2em;">💀</p>
+              <p>Все остальные</p>
+            </div>
+            <div class="timeline-item">
+              <p style="font-size: 3em;">🔬</p>
+              <p><strong>Нишевые игроки</strong><br><span class="dim">медицина, аэрокосмос,<br>военка</span></p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ===== АНАЛОГИЯ: AI = МИКРОЭЛЕКТРОНИКА ===== -->
+      <section data-background-gradient="linear-gradient(135deg, #1a0a2e 0%, #0d1117 100%)">
+        <h2>AI для IT — это</h2>
+        <h1 class="fragment highlight-orange" style="margin: 30px 0;">микроэлектроника<br>для электроники</h1>
+        <p class="fragment">Тот же механизм разрушения.<br>Те же последствия. Та же концентрация.</p>
+        <p class="fragment highlight-red" style="margin-top: 20px;"><strong>И это уже происходит — в три слоя.</strong></p>
+      </section>
+
+      <!-- ===== СЛОЙ 1 ===== -->
+      <section data-background-color="#0d1117">
+        <p class="layer-badge">СЛОЙ 1 — уже прошёл</p>
+        <h2>Платформы</h2>
+        <div class="fragment" style="margin-top: 30px;">
+          <p>Кастомная разработка с нуля</p>
+          <p class="highlight-orange" style="font-size: 2em;">↓</p>
+          <p>Salesforce, SAP, 1С, Oracle</p>
+        </div>
+        <p class="fragment" style="margin-top: 30px;">Программисты перешли<br>из <strong>создателей</strong> в <strong>настройщиков</strong></p>
+        <p class="fragment dim">Первая «микроэлектроника» для IT</p>
+      </section>
+
+      <!-- ===== СЛОЙ 2 ===== -->
+      <section>
+        <section data-background-color="#0d1117">
+          <p class="layer-badge">СЛОЙ 2 — идёт сейчас</p>
+          <h2>AI забирает кастомизацию</h2>
+          <p class="fragment" style="margin-top: 30px;">90% работы малых и средних IT-компаний сегодня:</p>
+          <ul class="fragment">
+            <li>Понять workflow клиента</li>
+            <li>Сконфигурировать модули</li>
+            <li>Написать код-клей</li>
+            <li>Обучить пользователей</li>
+          </ul>
+          <p class="fragment highlight-red" style="margin-top: 20px;"><strong>Рутинная интеллектуальная работа по паттернам</strong></p>
+        </section>
+
+        <section data-background-color="#1a0000">
+          <p class="big-number">57%</p>
+          <p style="font-size: 1.2em;">рабочих часов в США<br><strong>уже можно автоматизировать</strong><br>текущими AI-инструментами</p>
+          <p class="dim" style="margin-top: 20px;">McKinsey, ноябрь 2025</p>
+          <p class="fragment highlight-red" style="margin-top: 20px;">Это не будущее. Это настоящее.</p>
+        </section>
+      </section>
+
+      <!-- ===== СЛОЙ 3 ===== -->
+      <section data-background-color="#0d1117">
+        <p class="layer-badge">СЛОЙ 3 — что будет дальше</p>
+        <h2>Барьер входа взлетит</h2>
+        <ul style="margin-top: 30px;">
+          <li class="fragment">Обучение AI-моделей = <strong>огромные данные + мощности + экспертиза</strong></li>
+          <li class="fragment">Как дорогие фабрики микроэлектроники</li>
+          <li class="fragment">Мелкие игроки → зависимость от <span class="highlight-orange">OpenAI, Anthropic, Google</span></li>
+        </ul>
+        <p class="fragment" style="margin-top: 30px;">Малый и средний IT-бизнес исчезнет<br>так же, как исчезли <strong>радиомастерские</strong></p>
+      </section>
+
+      <!-- ===== КТО ВЫЖИВЕТ ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(180deg, #0d1117 0%, #0a1a0a 100%)">
+          <h2>Кто выживет?</h2>
+          <p class="dim" style="font-size: 1.2em; margin-top: 40px;">Два пути</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Путь 1: Узкие ниши</h3>
+          <p style="margin-top: 20px;">В электронике выжили:</p>
+          <ul>
+            <li class="fragment">Медицинское оборудование</li>
+            <li class="fragment">Аэрокосмическая отрасль</li>
+            <li class="fragment">Промышленные сенсоры</li>
+            <li class="fragment">Военные системы</li>
+          </ul>
+          <p class="fragment" style="margin-top: 20px;">Глубокая доменная экспертиза +<br>рынок слишком маленький для гигантов</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>В IT выживут:</h3>
+          <ul style="margin-top: 30px;">
+            <li class="fragment">AI для юристов <strong>конкретной юрисдикции</strong></li>
+            <li class="fragment">AI для управления складом <strong>определённого типа</strong></li>
+            <li class="fragment">AI для строительной документации <strong>в конкретной стране</strong></li>
+          </ul>
+          <p class="fragment highlight-orange" style="margin-top: 30px; font-size: 1.1em;">Не конкурировать с OpenAI на общих задачах,<br>а знать свою узкую нишу лучше всех</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Путь 2: R&D</h3>
+          <p class="fragment big-number" style="margin-top: 20px;">34-35%</p>
+          <p class="fragment">сотрудников выживших компаний<br>в микроэлектронике работают в <strong>R&D</strong></p>
+          <p class="fragment" style="margin-top: 30px;">McKinsey: спрос на <span class="highlight-green">креативность, критическое мышление,<br>принятие решений</span> вырастет на <strong>19% до 2030</strong></p>
+          <p class="fragment highlight-orange" style="margin-top: 20px; font-size: 1.1em;">Выживут те, кто умеет <strong>думать</strong>,<br>а не те, кто умеет конфигурировать</p>
+        </section>
+      </section>
+
+      <!-- ===== ВОПРОС: ЧТО ЕЩЁ СЛУЧИЛОСЬ? ===== -->
+      <section data-background-color="#0d1117">
+        <h2>Подождите...</h2>
+        <p class="fragment" style="margin-top: 40px; font-size: 1.2em;">А что <em>ещё</em> случилось, когда<br>электроника стала <span class="highlight-green">дешёвой</span>?</p>
+        <p class="fragment" style="margin-top: 30px;">Какие <strong>новые возможности</strong> появились?</p>
+        <p class="fragment dim" style="margin-top: 40px;">🤔 Подумайте...</p>
+      </section>
+
+      <!-- ===== ПЕРСОНАЛЬНЫЕ КОМПЬЮТЕРЫ ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(135deg, #0d1117 0%, #1a1a2e 100%)">
+          <h2>Персональные компьютеры</h2>
+          <p class="dim">Главная параллель</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>До микроэлектроники</h3>
+          <p style="font-size: 4em; margin: 20px 0;">🖥️</p>
+          <p>Мейнфреймы — <strong>размером с комнату</strong></p>
+          <p>Стоимость — <strong>миллионы долларов</strong></p>
+          <p class="dim" style="margin-top: 20px;">Только корпорации, государства, университеты</p>
+        </section>
+
+        <section data-auto-animate data-background-color="#0d1117">
+          <h3>После микроэлектроники</h3>
+          <div data-id="chain" class="timeline" style="flex-wrap: wrap; gap: 20px;">
+            <div class="timeline-item fragment">
+              <p>🖥️</p>
+              <p>На стол</p>
+            </div>
+            <div class="timeline-arrow fragment">→</div>
+            <div class="timeline-item fragment">
+              <p>💻</p>
+              <p>В сумку</p>
+            </div>
+            <div class="timeline-arrow fragment">→</div>
+            <div class="timeline-item fragment">
+              <p>📱</p>
+              <p>В карман</p>
+            </div>
+          </div>
+          <div class="fragment" style="margin-top: 30px;">
+            <p>Apple, Microsoft, интернет, смартфоны,<br><strong>вся цифровая экономика</strong></p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ===== ПЕРСОНАЛЬНЫЙ ЭКСПЕРТ ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(135deg, #1a0a2e 0%, #0d1117 100%)">
+          <h2>AI = персональный эксперт</h2>
+          <p class="dim">То же самое, но с интеллектом</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Раньше: экспертиза = дорого</h3>
+          <ul>
+            <li class="fragment">Юрист — от $300/час</li>
+            <li class="fragment">Финансовый консультант — не для малого бизнеса</li>
+            <li class="fragment">Врач-специалист — очередь на месяцы</li>
+            <li class="fragment">Архитектор, бухгалтер, аналитик...</li>
+          </ul>
+          <p class="fragment dim" style="margin-top: 20px;">Доступно только тем, кто может платить</p>
+        </section>
+
+        <section data-background-color="#0a1a0a">
+          <h3>Теперь: экспертиза для каждого</h3>
+          <ul>
+            <li class="fragment">Персональный <span class="highlight-orange">юрист</span></li>
+            <li class="fragment">Персональный <span class="highlight-orange">врач-консультант</span></li>
+            <li class="fragment">Персональный <span class="highlight-orange">финансовый советник</span></li>
+            <li class="fragment">Персональный <span class="highlight-orange">преподаватель</span> для детей</li>
+          </ul>
+          <p class="fragment highlight-green" style="margin-top: 30px; font-size: 1.1em;">Огромный новый рынок,<br>которого раньше не существовало</p>
+        </section>
+      </section>
+
+      <!-- ===== IT ВОЗНИК ПОВЕРХ ДЕШЁВОЙ ЭЛЕКТРОНИКИ ===== -->
+      <section data-background-gradient="linear-gradient(135deg, #0d1117 0%, #1a0a2e 100%)">
+        <h2>Ключевой инсайт</h2>
+        <p class="fragment" style="margin-top: 30px; font-size: 1.1em;">Вся IT-индустрия — программисты, сисадмины,<br>продакт-менеджеры, вся цифровая экономика —</p>
+        <p class="fragment big-text highlight-orange" style="margin: 20px 0;">не существовала бы<br>без дешёвых чипов</p>
+        <p class="fragment" style="margin-top: 20px;">Коллапс старой электроники породил<br>новую индустрию <strong>в десятки раз большую</strong></p>
+        <p class="fragment dim" style="margin-top: 20px;">Радиомастер → миллионы IT-специалистов</p>
+      </section>
+
+      <section data-background-color="#0a1a0a">
+        <h2>То же самое произойдёт с AI</h2>
+        <p class="fragment" style="margin-top: 30px;">Рутинный интеллект станет дешёвым</p>
+        <p class="fragment highlight-orange" style="font-size: 2em; margin: 20px 0;">↓</p>
+        <p class="fragment" style="font-size: 1.2em;">Поверх него вырастет<br><strong>совершенно новый слой индустрии</strong></p>
+        <p class="fragment dim" style="margin-top: 30px;">Как программисты 1960-х не могли представить App Store —<br>мы не можем представить, что появится поверх дешёвого интеллекта</p>
+      </section>
+
+      <!-- ===== ВОПРОС: ЧТО БУДЕТ ЭКВИВАЛЕНТОМ? ===== -->
+      <section data-background-color="#0d1117">
+        <h2>Вопрос залу</h2>
+        <p style="margin-top: 40px; font-size: 1.1em;">Микроэлектроника → ПК и IT-индустрия</p>
+        <p class="fragment" style="margin-top: 30px; font-size: 1.2em;">А что породит <span class="highlight-orange">дешёвый AI</span>?</p>
+        <p class="fragment" style="margin-top: 20px;">Что будет <strong>эквивалентом</strong> персонального компьютера<br>в пост-AI эпоху?</p>
+        <p class="fragment dim" style="margin-top: 40px;">🤔 Ваши версии?</p>
+      </section>
+
+      <!-- ===== ПЕРСОНАЛИЗАЦИЯ ===== -->
+      <section data-background-gradient="linear-gradient(135deg, #1a0a2e 0%, #0d1117 100%)">
+        <h2>Моё направление:</h2>
+        <h1 class="fragment highlight-orange">Персонализация</h1>
+        <p class="fragment" style="margin-top: 30px;">Эпоха массового производства:<br>один айфон, одна Windows, один Salesforce</p>
+        <p class="fragment" style="margin-top: 20px;">Дешёвый интеллект → <strong>массовая персонализация</strong>:<br>каждому — свой продукт, свой интерфейс,<br>генерируемый в реальном времени</p>
+        <p class="fragment dim" style="margin-top: 20px;">Как переход от мейнфреймов к ПК</p>
+      </section>
+
+      <!-- ===== ЧТО ДЕЛАЕТ AI ДЕШЁВЫМ? ===== -->
+      <section>
+        <section data-background-color="#0d1117">
+          <h2>Вопрос залу</h2>
+          <p style="margin-top: 40px; font-size: 1.1em;">Что <em>именно</em> делает дешёвым<br>и доступным текущая AI-революция?</p>
+          <p class="fragment dim" style="margin-top: 40px;">В чём её суть?</p>
+        </section>
+
+        <section data-background-gradient="linear-gradient(135deg, #0d1117 0%, #1a1a2e 100%)">
+          <h2>Рутинный интеллект</h2>
+          <p class="fragment" style="margin-top: 20px;">Не творчество. Не прорывные идеи.<br>Не глубокое понимание.</p>
+          <p class="fragment highlight-orange" style="margin-top: 20px; font-size: 1.1em;">Рутинная интеллектуальная работа<br>по паттернам:</p>
+          <ul class="fragment" style="margin-top: 10px;">
+            <li>Типовой код</li>
+            <li>Конфигурирование по образцу</li>
+            <li>Отчёты по шаблону</li>
+            <li>Перевод, суммаризация, классификация</li>
+          </ul>
+        </section>
+      </section>
+
+      <!-- ===== ЧТО ТАКОЕ РУТИННЫЙ ИНТЕЛЛЕКТ ===== -->
+      <section>
+        <section data-background-color="#0d1117">
+          <h2>Что такое «рутинный интеллект»</h2>
+          <p class="fragment" style="margin-top: 30px;">Работа, основанная на<br><strong>распознавании и применении паттернов</strong></p>
+          <p class="fragment" style="margin-top: 20px;">Видел 1000 похожих ситуаций →<br>применяешь выученные шаблоны к новому случаю</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Это может быть очень сложная работа</h3>
+          <ul style="margin-top: 20px;">
+            <li class="fragment">Юрист, составляющий типовой договор</li>
+            <li class="fragment">Врач, ставящий диагноз по стандартным симптомам</li>
+            <li class="fragment">Программист, пишущий CRUD-приложение</li>
+            <li class="fragment">Бухгалтер, закрывающий месяц</li>
+          </ul>
+          <p class="fragment dim" style="margin-top: 20px;">Требует образования и опыта.<br>Но по сути — <strong>известные паттерны к новым данным</strong>.</p>
+        </section>
+
+        <section data-background-color="#1a0a2e">
+          <h3>LLM = идеальные машины<br>для рутинного интеллекта</h3>
+          <p class="fragment" style="margin-top: 30px;">Статистические машины,<br>которые <strong>предсказывают следующий токен</strong></p>
+          <p class="fragment" style="margin-top: 20px;">Одна вещь невероятно хорошо:<br><span class="highlight-orange">распознать паттерн и применить его</span></p>
+          <p class="fragment dim" style="margin-top: 20px;">Это не ошибка дизайна — это их фундаментальная суть</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Два следствия</h3>
+          <div class="fragment" style="margin-top: 30px; text-align: left; padding: 0 40px;">
+            <p><span class="highlight-red">1.</span> LLM <strong>не могут</strong> делать настоящее творчество</p>
+            <p class="dim" style="margin-left: 30px; font-size: 0.85em;">Имитируют — перекомбинируют существующие идеи.<br>Не создают принципиально новые парадигмы.</p>
+          </div>
+          <div class="fragment" style="margin-top: 20px; text-align: left; padding: 0 40px;">
+            <p><span class="highlight-green">2.</span> Граница не между «умной» и «простой» работой</p>
+            <p class="dim" style="margin-left: 30px; font-size: 0.85em;">А между <strong>рутинной</strong> и <strong>творческой</strong></p>
+          </div>
+        </section>
+
+        <section data-background-color="#1a0000">
+          <h3>Кто уязвим?</h3>
+          <div style="margin-top: 30px;">
+            <p class="fragment">Программист с типовым сайтом<br><span class="highlight-red">более уязвим</span>, чем плотник</p>
+            <p class="fragment" style="margin-top: 20px;">Юрист, штампующий договоры<br><span class="highlight-red">более уязвим</span>, чем юрист-стратег</p>
+            <p class="fragment highlight-orange" style="margin-top: 30px; font-size: 1.1em;">Высокая зарплата и образование не защищают.<br>Защищает только <strong>настоящая творческая работа</strong>.</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ===== ПЛАТО LLM ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(135deg, #1a0000 0%, #0d1117 100%)">
+          <h2>Плато LLM и возможный крах<br>текущих лидеров</h2>
+          <p class="fragment dim" style="margin-top: 30px;">OpenAI, Anthropic, Google —<br>не защищены от той же логики</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Естественное плато</h3>
+          <p class="fragment" style="margin-top: 30px;">Каждое удвоение параметров<br>даёт <span class="highlight-red">всё меньший прирост</span></p>
+          <p class="fragment" style="margin-top: 20px;">Frontier-модели OpenAI<br>2024 vs 2026 → <strong>разница минимальна</strong></p>
+          <p class="fragment dim" style="margin-top: 10px;">GPT-3 → GPT-4 — революция<br>GPT-4 → следующие — эволюция</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Дешёвые модели догоняют</h3>
+          <p class="fragment" style="margin-top: 30px;"><span class="highlight-orange">DeepSeek</span> (2025):<br>сопоставим с OpenAI o1</p>
+          <p class="fragment big-text" style="margin: 20px 0;">в 20× дешевле</p>
+          <p class="fragment dim">На железе с экспортными ограничениями!</p>
+          <p class="fragment" style="margin-top: 20px;">Разрыв между платной frontier-моделью<br>и открытой моделью на вашем ноутбуке<br><span class="highlight-green">сокращается каждый квартал</span></p>
+        </section>
+
+        <section data-background-color="#1a0a2e">
+          <h3>Параллель с IBM</h3>
+          <div class="two-col" style="margin-top: 30px;">
+            <div class="fragment">
+              <p style="font-size: 2em;">🖥️</p>
+              <p><strong>Тогда</strong></p>
+              <p class="dim">IBM = дорогие мейнфреймы</p>
+              <p class="dim">ПК = «игрушки»</p>
+              <p>Но <strong>«достаточно хорошие»</strong><br>и дешёвые</p>
+            </div>
+            <div class="fragment">
+              <p style="font-size: 2em;">🤖</p>
+              <p><strong>Сейчас</strong></p>
+              <p class="dim">OpenAI = дорогие API</p>
+              <p class="dim">Open-source = «хуже»</p>
+              <p>Но <strong>«достаточно хорошие»</strong><br>и у каждого в кармане</p>
+            </div>
+          </div>
+        </section>
+
+        <section data-background-color="#1a0000">
+          <h3>Что это значит</h3>
+          <p class="fragment" style="margin-top: 30px;">Открытая модель из Китая или сообщества<br>→ уровень frontier, но на <strong>ноутбуке или телефоне</strong></p>
+          <p class="fragment highlight-red" style="margin-top: 20px; font-size: 1.1em;">Зачем платить за API,<br>если можно запустить локально?</p>
+          <p class="fragment dim" style="margin-top: 20px;">Третий слой разрушения —<br>параллельно с первыми двумя</p>
+        </section>
+      </section>
+
+      <!-- ===== СОЛО-ПРЕДПРИНИМАТЕЛИ ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(135deg, #0a1a0a 0%, #0d1117 100%)">
+          <h2>Эпоха<br>соло-предпринимателей</h2>
+          <p class="dim" style="margin-top: 20px;">Что становится возможным</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Один человек = целая команда</h3>
+          <p class="fragment" style="margin-top: 20px;">Дешёвый рутинный интеллект =<br>армия AI-помощников:</p>
+          <ul class="fragment">
+            <li>AI-программисты</li>
+            <li>AI-дизайнеры</li>
+            <li>AI-маркетологи</li>
+            <li>AI-юристы</li>
+          </ul>
+          <p class="fragment" style="margin-top: 20px;">Один человек с идеей → продукт,<br>который раньше требовал <span class="highlight-orange">команду из 20-50 человек</span></p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Доменная экспертиза = главный актив</h3>
+          <ul style="margin-top: 30px;">
+            <li class="fragment"><strong>Доктор</strong> с идеей медприложения</li>
+            <li class="fragment"><strong>Юрист</strong> с идеей правового ассистента</li>
+            <li class="fragment"><strong>Строитель</strong> с идеей системы управления объектами</li>
+          </ul>
+          <p class="fragment highlight-green" style="margin-top: 30px;">Каждый может в одиночку<br>построить продукт и вывести на рынок</p>
+          <p class="fragment dim" style="margin-top: 10px;">Не деньги и не команда — а знание предмета</p>
+        </section>
+      </section>
+
+      <!-- ===== АНАЛОГИЯ С YOUTUBE ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(135deg, #1a0000 0%, #0d1117 100%)">
+          <h2>Аналогия с YouTube</h2>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Телевидение → YouTube</h3>
+          <div class="two-col" style="margin-top: 20px;">
+            <div class="fragment">
+              <p><strong>Было</strong></p>
+              <p class="dim">Студии, оборудование,<br>команды, продюсеры</p>
+              <p class="dim">Немногочисленные гиганты<br>контролируют всё</p>
+            </div>
+            <div class="fragment">
+              <p><strong>Стало</strong></p>
+              <p class="highlight-green">Человек + телефон + идея</p>
+              <p class="highlight-green">Миллионы соло-креаторов,<br>каждый со своей нишей</p>
+            </div>
+          </div>
+          <p class="fragment" style="margin-top: 30px;">Не «лучше телевидение» —<br><strong>принципиально другая экосистема</strong></p>
+        </section>
+
+        <section data-background-color="#0a1a0a">
+          <h3>То же произойдёт с софтом</h3>
+          <p class="fragment" style="margin-top: 30px;">Не «Salesforce, но лучше»</p>
+          <p class="fragment highlight-orange" style="margin: 20px 0; font-size: 1.1em;">Миллионы специализированных AI-приложений<br>от соло-разработчиков</p>
+          <ul class="fragment">
+            <li>Объём софта вырастет <strong>на порядки</strong></li>
+            <li>Разнообразие — <strong>экспоненциально</strong></li>
+            <li>Новые профессии, которых ещё не существует</li>
+          </ul>
+        </section>
+      </section>
+
+      <!-- ===== НОВОЕ РАСПРЕДЕЛЕНИЕ ===== -->
+      <section data-background-color="#0d1117">
+        <h2>Новое распределение</h2>
+        <div class="two-col" style="margin-top: 30px;">
+          <div class="fragment">
+            <p><strong>Сегодня</strong></p>
+            <p>Наёмные сотрудники<br>средних и крупных компаний</p>
+            <p class="dim">Кастомизация платформ</p>
+            <p class="highlight-red" style="margin-top: 10px;">Настройщики готового</p>
+          </div>
+          <div class="fragment">
+            <p><strong>Завтра</strong></p>
+            <p>Соло-предприниматели<br>и крошечные команды</p>
+            <p class="dim">Продукты на базе AI-платформ</p>
+            <p class="highlight-green" style="margin-top: 10px;">Авторы своего</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ОКНО ВОЗМОЖНОСТЕЙ ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(135deg, #1a0000 0%, #0d1117 100%)">
+          <h2>Окно возможностей<br><span class="highlight-red">будет коротким</span></h2>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Раньше: десятилетия на адаптацию</h3>
+          <div style="margin-top: 20px;">
+            <p class="fragment">Интегральные схемы → смерть радиомастерских<br><span class="big-number" style="font-size: 2em;">~30 лет</span></p>
+            <p class="fragment" style="margin-top: 15px;">Мейнфреймы → ПК<br><span class="big-number" style="font-size: 2em;">15-20 лет</span></p>
+          </div>
+          <p class="fragment dim" style="margin-top: 20px;">Целое поколение успевало адаптироваться</p>
+        </section>
+
+        <section data-background-color="#1a0000">
+          <h3>Сейчас: AI ускоряет всё</h3>
+          <ul style="margin-top: 20px;">
+            <li class="fragment">Софт разрабатывается быстрее</li>
+            <li class="fragment">Модели обучаются быстрее</li>
+            <li class="fragment">Идеи распространяются мгновенно</li>
+            <li class="fragment">Конкуренты копируют за недели, не за годы</li>
+          </ul>
+          <p class="fragment" style="margin-top: 20px;"><span class="big-number" style="font-size: 1.5em;">~246 000</span><br>уволенных в tech в 2025 году</p>
+        </section>
+
+        <section data-background-color="#1a0000">
+          <div style="margin-top: 20px;">
+            <p>У радиомастеров были десятилетия</p>
+            <p class="fragment big-text highlight-red" style="margin: 30px 0;">У нас — 2-5 лет</p>
+            <p class="fragment">Кто запрыгнет <strong>сейчас</strong> — займёт места</p>
+            <p class="fragment dim">Кто будет ждать — может не успеть</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ===== DISCLAIMER ===== -->
+      <section data-background-color="#0d1117">
+        <h3>Дисклеймер</h3>
+        <p class="fragment" style="margin-top: 30px;">Может быть, Salesforce не умрёт</p>
+        <p class="fragment">Может быть, открытые модели не догонят</p>
+        <p class="fragment">Может быть, соло-предприниматели<br>не станут нормой</p>
+        <p class="fragment highlight-orange" style="margin-top: 30px; font-size: 1.1em;">Одна из возможных картин будущего,<br>а не пророчество</p>
+      </section>
+
+      <!-- ===== ФИНАЛЬНЫЙ ПРИЗЫВ ===== -->
+      <section>
+        <section data-background-gradient="linear-gradient(135deg, #0d1117 0%, #1a0a2e 100%)">
+          <h2>Но одно точно:</h2>
+          <p class="fragment big-text" style="margin: 30px 0;">Старый порядок<br>не сохранится</p>
+          <p class="fragment">Компании исчезнут. Профессии станут ненужными.</p>
+          <p class="fragment highlight-green">Но появятся новые возможности,<br>новые ниши, новые индустрии.</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h3>Выигрывает не тот,<br>кто точнее предсказал</h3>
+          <p class="fragment highlight-orange" style="margin-top: 30px; font-size: 1.2em;">А тот, кто раньше понял,<br>что старое кончается</p>
+          <p class="fragment" style="margin-top: 20px;">Не обязательно угадать с первого раза.<br>Важно <strong>быть в движении</strong>.</p>
+        </section>
+
+        <section data-background-gradient="linear-gradient(135deg, #1a0a2e 0%, #0d1117 50%, #0a1a0a 100%)">
+          <h2>Не ждите</h2>
+          <ul style="margin-top: 30px;">
+            <li class="fragment">Какая часть вашей работы — <strong>рутинная</strong>?</li>
+            <li class="fragment">В чём <strong>настоящая ценность</strong> вашей компании?</li>
+            <li class="fragment">Где <strong>окна возможностей</strong> в вашей отрасли?</li>
+          </ul>
+          <p class="fragment highlight-orange" style="margin-top: 40px; font-size: 1.2em;">Те, кто задают эти вопросы сегодня —<br>будут писать правила завтра</p>
+          <p class="fragment dim" style="margin-top: 10px;">Те, кто ждёт — будут играть по чужим</p>
+        </section>
+
+        <section data-background-color="#0d1117">
+          <h1 style="margin-top: 60px;">Спасибо</h1>
+        </section>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/plugin/highlight/highlight.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/plugin/markdown/markdown.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/plugin/notes/notes.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      history: true,
+      controls: true,
+      progress: true,
+      center: true,
+      transition: 'fade',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      width: 1200,
+      height: 700,
+      margin: 0.06,
+      plugins: [RevealHighlight, RevealMarkdown, RevealNotes]
+    });
+  </script>
+</body>
+</html>
